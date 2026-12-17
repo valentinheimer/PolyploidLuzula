@@ -29,21 +29,16 @@ detect_machine() {
 
 MACHINE="$(detect_machine)"
 
-# shellcheck disable=SC1073
 case "$MACHINE" in
   linux)
-    DATA_ROOT="/mnt/zidshare/FG_Biodiversität/Valentin/Projects"
-    ;;
+    DATA_ROOT="/mnt/zidshare/FG_Biodiversität/Valentin/Projects";;
   mac)
     # Mounted via Finder: smb://zidshare/Botanik/AG_Botanik
     # If mounted twice, macOS may name it AG_Botanik-1 — unmount the duplicate.
     DATA_ROOT="/Volumes/AG_Botanik/FG_Biodiversität/Valentin/Projects" ;;
-    # shellcheck disable=SC1072
-    ;;
   leo5)
     # The share is not mounted on the cluster: stage data to $SCRATCH (see README).
-    DATA_ROOT="${SCRATCH:?SCRATCH is not set}/Projects"
-    ;;
+    DATA_ROOT="${SCRATCH:?SCRATCH is not set}/Projects";;
   *)
     echo "paths.sh: unknown machine '$MACHINE'" >&2
     return 1 2>/dev/null || exit 1
