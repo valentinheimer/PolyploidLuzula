@@ -1,0 +1,22 @@
+# Append to ~/.ssh/config on BOTH the Linux machine and the Mac.
+# Then `ssh leo5` works, and VS Code Remote-SSH lists "leo5" as a host.
+#
+# Check the HostName against the address you use today
+# (`ssh <user>@<host>`); off campus you need the university VPN.
+
+Host leo5
+    HostName login.leo5.uibk.ac.at        # <-- verify
+    User YOUR_LEO_USERNAME                # <-- e.g. c7xxxxxx
+    IdentityFile ~/.ssh/id_ed25519
+    ServerAliveInterval 60
+    # Reuse one connection: log in once, later ssh/rsync/VS Code sessions are instant
+    ControlMaster auto
+    ControlPath ~/.ssh/cm-%r@%h:%p
+    ControlPersist 4h
+
+# Key setup (once per computer):
+#   ssh-keygen -t ed25519
+#   ssh-copy-id leo5
+# On the Mac, also add to the Host block:
+#   UseKeychain yes
+#   AddKeysToAgent yes

@@ -1,0 +1,154 @@
+Lalp_20782_01-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1371060 A
+      5 B
+ 768285 C
+     10 D
+ 779543 G
+      3 H
+    426 K
+    461 M
+426387324 N
+   1467 R
+    298 S
+1359939 T
+      8 V
+    559 W
+   1397 Y
+
+
+
+Lalp_22262_05-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1373264 A
+      1 B
+ 749286 C
+      4 D
+ 762245 G
+      3 H
+    276 K
+    268 M
+426418157 N
+    932 R
+    191 S
+1364948 T
+      2 V
+    369 W
+    839 Y
+
+
+
+Lcam_11371_01-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1317994 A
+ 723794 C
+ 737861 G
+    136 K
+    133 M
+426580809 N
+    394 R
+     84 S
+1309082 T
+    147 W
+    351 Y
+
+
+
+
+Ldif_11841_04-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1633605 A
+ 888327 C
+ 902008 G
+    201 K
+    229 M
+425621159 N
+    650 R
+    109 S
+1623685 T
+    231 W
+    581 Y
+
+
+
+Ldiv_12511_02-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1265193 A
+      2 B
+ 686854 C
+      4 D
+ 699028 G
+      3 H
+    324 K
+    286 M
+426758494 N
+   1052 R
+    247 S
+1257730 T
+      3 V
+    429 W
+   1136 Y
+
+
+
+Lexs_21921_01-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1240876 A
+ 669447 C
+ 681458 G
+    169 K
+    170 M
+426844926 N
+    504 R
+     83 S
+1232598 T
+    155 W
+    399 Y
+
+
+
+Lniv_40881_01-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1616716 A
+ 882848 C
+ 897773 G
+    392 K
+    379 M
+425659815 N
+   1131 R
+    262 S
+1609762 T
+    509 W
+   1198 Y
+
+
+
+Lpal_12561_01-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1222274 A
+ 670137 C
+ 682543 G
+     79 K
+     70 M
+426879864 N
+    224 R
+     41 S
+1215286 T
+     68 W
+    199 Y
+
+
+
+Ltau_32742_01-bcftoolsConsensus_FINAL.fa.gz
+IUPAC ambiguity code counts:
+1683903 A
+ 928675 C
+ 942322 G
+    276 K
+    221 M
+425440233 N
+    766 R
+    156 S
+1673194 T
+    285 W
+    754 Y

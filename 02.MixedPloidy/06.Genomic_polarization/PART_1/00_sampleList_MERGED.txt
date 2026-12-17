@@ -1,0 +1,3 @@
+MASTER_SingleRuns_ALLsamples_RAW.vcf.gz
+MASTER_SingleRuns_ALLsamples_RAW_0.25fract.vcf.gz
+MASTER_SingleRuns_ALLsamples_RAW-DPfilter.vcf.gz

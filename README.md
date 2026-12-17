@@ -1,11 +1,10 @@
-# Cross-ploidy hybridisation in Alpine woodrushes is associated with ecological additivity and scale-dependent niche divergence #
+# Hybridization and Polyploidy shaped the Evolutionary History of a Complex of Cryptic Species in European Woodrushes (<em>Luzula</em> sect. <em>Luzula</em>) #
 
-Scripts for Heimer et al. (2026) New Phytol (https://doi.org/10.1111/nph.71443)
+Code used for Heimer et al. (2026) Syst Biol (https://doi.org/10.1093/sysbio/syaf065)
 
-In this study, we use a large-scale (n = 519) genomic and ecological dataset to confirm the proposed hybrid origin of the Alpine woodrush <em>Luzula alpina</em>. 
-We further asssess the ecological consequences of cross-ploidy hybridisation across different spatial scales using coarse-grained environmental data from public 
-databases and fine-grained data from plot-level vegetation surveys. Specifically, we test if cross-ploidy hybridisation results in deviations from the expected 
-eco-genetic additivity in the hybrid <em>L. alpina</em> and assess whether its morphology reflects the hybrid origin.
+In this study, we analyze a large-scale (n = 1,002) genomic dataset of European species of <em>Luzula sect. Luzula</em> to disentangle their evolutionary history. 
+We first reconstructed phylogenetic relationships and assessed gene flow among diploids, establishing a baseline for investigating the origin of polyploids. 
+By analyzing patterns of genotype frequencies and genetic affinities to diploids, we then inferred the most likely parental species of polyploids.
 
-This repository contains scripts to process sequencing reads derived from ddRADseq, vegetation data from small-scale vegetation relevés and morphological data from 
-morphometric measurements of herbarium vouchers.
+This repository contains scripts to process genomic data derived from ddRADseq and Sanger sequencing of plastid regions. For each analysis, the most important scripts 
+that should allow replication of the workflow are included.

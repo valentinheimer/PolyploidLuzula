@@ -1,0 +1,3 @@
+sample SNP indels
+MASTER_SingleRuns_ALLsamples_RAW.vcf.gz 229631
+MASTER_SingleRuns_ALLsamples_RAW_0.25fract.vcf.gz 99566

@@ -1,0 +1,22 @@
+# Optional conda / micromamba environment — mainly useful on Leo5, where you
+# can't install system packages. Create with:
+#   micromamba create -f envs/r-tools.yml      (or: conda env create -f ...)
+# Then point VS Code's r.rterm.linux (Remote settings for leo5) at
+#   <env>/bin/radian
+# Tip: put conda envs on $SCRATCH if $HOME quota is tight
+#   (conda config --add envs_dirs $SCRATCH/conda_envs).
+name: r-tools
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base>=4.4
+  - radian
+  - r-languageserver
+  - r-httpgd          # if conda can't solve this, drop it and run setup/install_r_tooling.R
+  - r-jsonlite
+  - r-tidyverse
+  # add project tools here, e.g.:
+  # - bcftools
+  # - samtools
+  # - plink2
